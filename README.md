@@ -3,8 +3,7 @@ YMM4のカラーピッカーのUIを変更・追加するプラグイン
 ## 概要
 - カラーピッカーのUIを変更するプラグインです。
 - プラグインを導入すると添付画像のようにカラーピッカーがタブで切り替えられるようになります。
-<img width="430" height="297" alt="image" src="https://github.com/user-attachments/assets/2adccda4-f96e-4a6a-baeb-088008ee06d7" />
-
+<img width="533" height="358" alt="image" src="https://github.com/user-attachments/assets/f0bc41cf-f00f-4cb7-902f-71d94eb77b70" />
 
 - 現状あるのは標準、三角形、四角形です。
 - タブを切り替えてから閉じ、再度カラーピッカーを開いても最後に開いたカラーピッカーの状態が保持されます。
@@ -14,11 +13,14 @@ YMM4のカラーピッカーのUIを変更・追加するプラグイン
 
 ## コードについて
 - このプラグインはclaudeを用いて制作しています。そのためコード内に複数のコメントがあると思われます。予めご了承ください。
-- また、当リポジトリはMIT LICENSEを採用しているため、ライセンス制限の範囲内であればご自由にお使いいただけます。
+- また、当リポジトリはThe Unlicenseを採用しているため、クレジット表記不要でご自由にお使いいただけます。
 
 ## バグについて
 - バグについては私左コントローラーの[X(旧Twitter)のDM](https://x.com/aoihou0518)へどうぞ
 - 共同開発者である[イヤホン](https://github.com/panko200)へのバグ報告は負担になりますので必ず私にお願いいたします。
+
+## 予定中のアップデート
+- 背景色の（[てとら様](https://github.com/tetra-te)作の[カスタムテーマプラグイン](https://github.com/tetra-te/CustomThemePlugin)なども含め）テーマカラー対応
 
 ## changelog
 - 2026/08/05 β1.0.0 β版公開
